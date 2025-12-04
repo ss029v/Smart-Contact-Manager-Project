@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- <link rel="stylesheet" href="/css/output.css"> -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" th:href="@{/css/output.css}">
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+
+
+</head>
+
+
+<body>
+  <div th:replace="~{navbar :: navbar}"></div>
+  <h1 class="pt-20"> Welcone in Qedge <a th:href="${link}"> to Qedge</a> </h1>
+  <div class="bg-gray-100 w-1/2 p-4 mx-auto mt-4 flex flex-col">
+    <form class="w-full p-4 mx-auto items-center ">
+      <legend>Login Form</legend>
+
+      <h1 data-th-text="${name}" class="text-2 font-bold"> nareshit</h1>
+      <p class="bg-gray-200 p-4 rounded"> Course:-<span th:text="${course}">full stack pythonn developer</span></p>
+      <label for="username" class="block text-gray-700 text-sm font-bold mb-2">Username:</label>
+      <input
+        class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+        type="text" id="username" name="username" data-th-value="${username}" required><br><br>
+      <label for="password" class="block text-gray-700 text-sm font-bold mb-2">Password:</label>
+      <input
+        class="shadow appearance-none border border-blue-500 rounded w-full py-2 px-3 text-blue-700 bg-blue-100 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-400"
+        type="password" id="password" name="password" data-th-value="${password}" required /><br><br>
+
+      <button
+        class="px-4 py-2 rounded bg-blue-600 text-white font-bold shadow hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-400 max-auto block">
+        Login
+      </button>
+
+    </form>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta commodi vero provident a alias reiciendis quae
+      cupiditate minima maxime tempora doloremque repellat, laudantium et ducimus nostrum, necessitatibus vel aut
+      architecto.</p>
+  </div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</body>
+
+</html>
